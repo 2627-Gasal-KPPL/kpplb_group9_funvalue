@@ -19,8 +19,8 @@ Agile. Aplikasi ini memiliki beberapa fitur yang memerlukan pengujian serta peng
 |----------|----------|----------|
 | 1   | Plan   | 01_plan.md  |
 | 2-3   | Sprint 1 - Fitur untuk menambahkan tugas dan melihat daftar tugas (Requirements, Design, Code, Test) | 02_requirements.md, 03_use_cases.md, 04_design.md, 05_testing.md|
-| 4-5   | Sprint 2 - Fitur untuk menambahkan tenggat tugas dan kategorisasi tugas (Requirements, Design, Code, Test) | 02_requirements.md, 03_use_cases.md, 04_design.md, 05_testing.md|
-| 6-7   | Sprint 3 - Menambahkan fitur untuk menandai tugas selesai, menghapus tugas, serta menambahkan daftar `command yang bisa digunakan (Requirements, Design, Code, Test) | 02_requirements.md, 03_use_cases.md, 04_design.md, 05_testing.md|
+| 4-5   | Sprint 2 - Fitur untuk menambahkan file penyimpanan tugas, tenggat tugas dan kategorisasi tugas (Requirements, Design, Code, Test) | 02_requirements.md, 03_use_cases.md, 04_design.md, 05_testing.md|
+| 6-7   | Sprint 3 - Menambahkan fitur untuk menandai tugas selesai, mengedit tugas, menghapus tugas, serta menambahkan daftar `command yang bisa digunakan (Requirements, Design, Code, Test) | 02_requirements.md, 03_use_cases.md, 04_design.md, 05_testing.md|
 | 8   | Mendesain dan mempersiapkan slide  | slides.pdf |
 
 
