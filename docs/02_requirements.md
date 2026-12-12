@@ -11,5 +11,5 @@
 | R6   | Pengguna bisa menandai tugas yang telah selesai |
 | R7   | Pengguna bisa mengganti status tugas yang sudah selesai ke belum selesai |
 | R8   | Pengguna bisa menghapus tugas |
-| R9   | Daftar tugas yang dibuat akan tersimpan di `tasks.txt`  |
+| R9   | Daftar tugas yang dibuat akan tersimpan di `tasks.json`  |
 | R10   | Pengguna bisa menggunakan command `help` untuk menampilkan semua daftar command yang bisa digunakan pada aplikasi |
