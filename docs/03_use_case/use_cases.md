@@ -21,7 +21,7 @@
 
 ## UC2: Lihat Daftar Tugas
 - **Actor:** Pengguna
-- **Requirement:** R2
+- **Requirement:** R2,R10,R11
 - **Main steps:**
 1. Pengguna melihat daftar tugas beserta kategorinya dengan `list`
 - **Optional steps:**
