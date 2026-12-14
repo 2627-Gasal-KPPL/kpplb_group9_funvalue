@@ -13,7 +13,7 @@ cd src
 python dotodue.py
 ```
 
-Ketik `help` di dalam aplikasi untuk melihat semua perintah yang tersedia, dan tekan `Ctrl+C` untuk keluar. Data tugas tersimpan otomatis di `src/task.json`.
+Ketik `help` di dalam aplikasi untuk melihat semua perintah yang tersedia, dan tekan `Ctrl+C` untuk keluar. Data tugas tersimpan otomatis di `src/tasks.json`.
 
 ## Example
 ```
