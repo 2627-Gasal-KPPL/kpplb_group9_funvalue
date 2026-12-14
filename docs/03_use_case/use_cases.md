@@ -23,7 +23,7 @@
   - Tenggat sudah lewat dari waktu sekarang: Aplikasi menampilkan "Tenggat sudah lewat dari waktu sekarang. Yakin? (y/n)". Jika `y`, tenggat diterima. Jika `n`, kembali ke input tenggat
   - Label bernama `done` (tanpa membedakan huruf besar/kecil): Aplikasi menampilkan pesan "Error: label tidak boleh bernama 'done'" dan mengulang input label
   - Input dibatalkan di tengah proses (Ctrl+C / Ctrl+D): Aplikasi menampilkan "Penambahan tugas dibatalkan" dan tugas tidak disimpan
-  - Gagal menyimpan ke `tasks.json`: Aplikasi menampilkan pesan "Error: gagal menyimpan ke src/tasks.json" dan tugas tidak ditambahkan
+  - Gagal menyimpan ke `tasks.json`: Aplikasi menampilkan pesan "Error: gagal menyimpan ke tasks.json" dan tugas tidak ditambahkan
 
 
 ## UC2: Lihat Daftar Tugas
