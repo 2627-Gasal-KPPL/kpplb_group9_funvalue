@@ -11,7 +11,7 @@
 3. Jika `y`, pengguna memasukkan tenggat dengan format `DD-MM-YYYY hh:mm`. Jika `n`, lanjut tanpa tenggat
 4. Aplikasi menanyakan "Tambah label? (y/n)"
 5. Jika `y`, pengguna memasukkan nama label (bebas, lalu Enter). Jika `n`, lanjut tanpa label
-6. Aplikasi menyimpan tugas baru ke `task.json`
+6. Aplikasi menyimpan tugas baru ke `tasks.json`
 7. Aplikasi menampilkan pesan "Tugas [`<indeks>`] `<nama tugas>` telah dibuat"
 - **Tidak mengisi input opsional:**
   - Tenggat `n`: tugas dibuat tanpa tenggat
@@ -23,7 +23,7 @@
   - Tenggat sudah lewat dari waktu sekarang: Aplikasi menampilkan "Tenggat sudah lewat dari waktu sekarang. Yakin? (y/n)". Jika `y`, tenggat diterima. Jika `n`, kembali ke input tenggat
   - Label bernama `done` (tanpa membedakan huruf besar/kecil): Aplikasi menampilkan pesan "Error: label tidak boleh bernama 'done'" dan mengulang input label
   - Input dibatalkan di tengah proses (Ctrl+C / Ctrl+D): Aplikasi menampilkan "Penambahan tugas dibatalkan" dan tugas tidak disimpan
-  - Gagal menyimpan ke `task.json`: Aplikasi menampilkan pesan "Error: gagal menyimpan ke src/task.json" dan tugas tidak ditambahkan
+  - Gagal menyimpan ke `tasks.json`: Aplikasi menampilkan pesan "Error: gagal menyimpan ke src/tasks.json" dan tugas tidak ditambahkan
 
 
 ## UC2: Lihat Daftar Tugas
@@ -44,7 +44,7 @@
   - Belum ada tugas: Aplikasi menampilkan pesan "Belum ada tugas"
   - Nama label tidak ditemukan: Aplikasi menampilkan pesan "Kategori tidak ditemukan"
   - `list done` saat belum ada tugas selesai: Aplikasi menampilkan pesan "Belum ada tugas yang selesai"
-  - Tenggat pada `task.json` yang tidak valid ditampilkan apa adanya tanpa sisa waktu dan tanpa warna merah
+  - Tenggat pada `tasks.json` yang tidak valid ditampilkan apa adanya tanpa sisa waktu dan tanpa warna merah
 
 
 ## UC3: Edit Tugas
@@ -55,7 +55,7 @@
 2. Aplikasi menampilkan judul saat ini dan meminta judul baru. Enter berarti tidak diubah
 3. Aplikasi menampilkan tenggat saat ini dan meminta tenggat baru (`DD-MM-YYYY hh:mm`). Enter berarti tidak diubah, `-` berarti tenggat dihapus
 4. Aplikasi menampilkan label saat ini dan meminta label baru. Enter berarti tidak diubah, `-` berarti label dihapus
-5. Aplikasi menyimpan perubahan ke `task.json`
+5. Aplikasi menyimpan perubahan ke `tasks.json`
 6. Aplikasi menampilkan pesan "Tugas [`<indeks>`] `<nama tugas>` telah diubah"
 - **Wrong Input:**
   - Indeks kosong: Aplikasi menampilkan pesan "Error: indeks tugas tidak boleh kosong"
@@ -73,7 +73,7 @@
 - **Requirement:** R8
 - **Main steps:**
 1. Pengguna menghapus tugas dengan `delete <indeks>`
-2. Aplikasi menghapus tugas dan memperbarui `task.json`
+2. Aplikasi menghapus tugas dan memperbarui `tasks.json`
 3. Aplikasi menampilkan pesan "Tugas [`<indeks>`] `<nama tugas>` telah dihapus"
 - **Wrong Input:**
   - Indeks kosong, bukan angka, atau di luar daftar: pesan error sama seperti UC3
@@ -86,7 +86,7 @@
 - **Requirement:** R6
 - **Main steps:**
 1. Pengguna menandai tugas selesai dengan `done <indeks>`
-2. Aplikasi menyimpan status selesai ke `task.json`
+2. Aplikasi menyimpan status selesai ke `tasks.json`
 3. Aplikasi menampilkan pesan "Tugas [`<indeks>`] `<nama tugas>` ditandai selesai"
 4. Pada `list`, tugas tersebut ditampilkan berwarna hijau
 - **Wrong Input:**
@@ -99,7 +99,7 @@
 - **Requirement:** R7
 - **Main steps:**
 1. Pengguna mengembalikan status tugas dengan `undone <indeks>`
-2. Aplikasi menyimpan status belum selesai ke `task.json`
+2. Aplikasi menyimpan status belum selesai ke `tasks.json`
 3. Aplikasi menampilkan pesan "Tugas [`<indeks>`] `<nama tugas>` ditandai belum selesai"
 - **Wrong Input:**
   - Indeks kosong, bukan angka, atau di luar daftar: pesan error sama seperti UC3
@@ -118,5 +118,5 @@
 
 ## Penanganan Umum
 - Perintah tidak dikenal: Aplikasi menampilkan pesan `Error: perintah <perintah> tidak dikenal`
-- `task.json` rusak atau tidak bisa dibaca saat aplikasi dimulai: Aplikasi menampilkan pesan error dan memulai dengan daftar kosong
-- Data tugas dibaca dari `task.json` saat aplikasi dimulai, sehingga tugas tetap ada setelah aplikasi dijalankan ulang
+- `tasks.json` rusak atau tidak bisa dibaca saat aplikasi dimulai: Aplikasi menampilkan pesan error dan memulai dengan daftar kosong
+- Data tugas dibaca dari `tasks.json` saat aplikasi dimulai, sehingga tugas tetap ada setelah aplikasi dijalankan ulang
