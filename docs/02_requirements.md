@@ -13,5 +13,5 @@
 | R8   | Pengguna bisa menghapus tugas |
 | R9   | Daftar tugas yang dibuat akan tersimpan di `tasks.json`  |
 | R10 | Daftar tugas menampilkan label dan tenggat dari setiap tugas |
-| R11 | Daftar tugas menampilkan sisa waktu yang tersisa dari setiap tugas
+| R11 | Daftar tugas menampilkan sisa waktu yang tersisa dari setiap tugas |
 | R12   | Pengguna bisa menggunakan command `help` untuk menampilkan semua daftar command yang bisa digunakan pada aplikasi |
