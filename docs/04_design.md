@@ -2,7 +2,7 @@
 ## Commands
 | Command  | What it does | Example
 |----------|----------|----------|
-| `add <task name>`  | Menambah tugas baru, lalu menanyakan tenggat dan label | `add Baca Buku`,  |
+| `add <task name>`  | Menambah tugas baru, lalu menanyakan tenggat dan label | `add Baca Buku` |
 | `y` / `n` | Menjawab apakah ingin menambah tenggat / label | `y` |
 | `DD-MM-YYYY HH:MM` | Menambah tenggat tugas (jika tenggat sudah lewat, diminta konfirmasi y/n) |   `01-01-2027 23:59` |
 | `<label tugas>`  | Menambah label tugas (disimpan di field `category`, tidak boleh bernama `done`) | `Daily activity` |
@@ -24,7 +24,7 @@ Tugas disimpan dalam file `tasks.json`
     "category": "kppl",
     "deadline": "24-12-2026 23:59",
     "done": true
-  },
+  }
 ]
 ```
 
